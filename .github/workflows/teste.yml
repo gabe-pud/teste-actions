@@ -1,0 +1,19 @@
+name: "Meu Workflow"
+
+on: 
+  push:
+    branches:
+      - main
+
+jobs:
+  job01:
+    name: "job de teste 01"
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: "exibir mensagem de teste"
+        run: |
+          echo "este é um teste de workflow"
+          ls -la
+        
+  
